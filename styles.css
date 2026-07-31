@@ -634,17 +634,48 @@ textarea {
 }
 
 
-/* Official HSK Facilities Management logo */
+}
+
+
+}
+
+
+}
+
+
+/* Compact, balanced website header logo */
+.site-header .nav-wrap {
+  min-height: 82px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 64px;
+  overflow: hidden;
+}
+
 .logo img {
   display: block;
-  width: 230px;
-  max-width: 42vw;
-  height: auto;
+  width: 245px;
+  max-width: 40vw;
+  height: 64px;
+  object-fit: contain;
+  object-position: left center;
 }
 
 @media (max-width: 640px) {
+  .site-header .nav-wrap {
+    min-height: 70px;
+  }
+
+  .logo {
+    height: 52px;
+  }
+
   .logo img {
-    width: 175px;
-    max-width: 55vw;
+    width: 190px;
+    max-width: 56vw;
+    height: 52px;
   }
 }
